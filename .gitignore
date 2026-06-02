@@ -1,0 +1,7 @@
+.gradle/
+build/
+build-logic/build/
+build-logic/.gradle/
+.idea/
+*.iml
+.DS_Store
